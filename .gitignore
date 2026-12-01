@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 环境与密钥
+.venv/
+venv/
+.env
+.env.*
+
+# 运行时状态
+.todo.json
+
+# 工作区只保留占位文件，测试产物不入库
+HarnessWorkSpace/*
+!HarnessWorkSpace/.gitkeep
